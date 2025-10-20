@@ -1,0 +1,88 @@
+body{
+  background: linear-gradient(90deg, #030712, #002645);
+}
+
+.container-projects{
+  position: relative;
+  padding-top: 20vh;
+  width: 100vw;
+  display: grid;
+  z-index: -1;
+}
+
+.container-projects .project{
+  height: 40vh;
+  width: 100%;
+  margin: 0;
+  padding: 0;
+  margin-top: 2vw;
+}
+
+.container-projects .project .subcontainer1{
+  height: 100%;
+  display: flex;
+  margin: 0 5%;
+}
+
+.container-projects .project .subcontainer1 img{
+  width: 30%;
+  object-fit: contain;
+}
+
+ .subcontainer2{
+  height: 100%;
+  width: 100%;
+  padding-left: 5%;
+}
+
+.subcontainer2 h2{
+  color: white;
+}
+
+.subcontainer2 p{
+  color: #A0A0A0;
+  width: 100%;
+}
+
+.container-projects .bar{
+  height: 2px;
+  width: 90%;
+  margin-left: 5%;
+  margin-top: 0;
+  background-color: #272E3E;
+}
+
+
+@media only screen and (max-width: 900px) {
+
+  .container-projects{
+    padding-bottom: 5%;
+  }
+
+  .container-projects .project .subcontainer1{
+    height: auto;
+    display: grid;
+    justify-content: center;
+    align-items: center;
+  }
+
+  .subcontainer2{
+    padding: 0;
+  }
+
+  .container-projects .project{
+    height: auto;
+    padding-top: 5%;
+  }
+
+  .container-projects .project .subcontainer1 img{
+    width: 80%;
+    margin:  0 auto;
+    margin-bottom: 5%;
+  }
+
+  .subcontainer2 h2{
+    text-align: center;
+  }
+
+}
